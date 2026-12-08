@@ -39,7 +39,7 @@ export default function Register() {
       ...(form.fecha_nacimiento && { fecha_nacimiento: form.fecha_nacimiento }),
       ...(form.rol === 'DOCTOR' && {
         especialidad: form.especialidad,
-        cedula_profesional: form.cedula_profesional,
+        cedula: form.cedula_profesional,
       }),
     };
 
